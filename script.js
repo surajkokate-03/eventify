@@ -505,3 +505,190 @@ function initKeyboardNav() {
   `;
   document.head.appendChild(style);
 }
+
+/* ─── EVENT DETAIL MODAL ──────────────────── */
+function initEventModal() {
+  const modal      = document.getElementById('eventModal');
+  const closeBtn   = document.getElementById('modalClose');
+  const shareBtn   = document.getElementById('modalShareBtn');
+  const registerBtn = document.getElementById('modalRegisterBtn');
+  if (!modal) return;
+
+  // Banner SVG patterns per category
+  const bannerSVGs = {
+    conference: `<svg viewBox="0 0 680 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="680" height="200" fill="url(#mb1)"/>
+      <circle cx="340" cy="100" r="120" fill="rgba(255,255,255,0.04)"/>
+      <rect x="200" y="70" width="280" height="10" rx="5" fill="rgba(255,255,255,0.25)"/>
+      <rect x="240" y="88" width="200" height="7" rx="3.5" fill="rgba(255,255,255,0.15)"/>
+      <rect x="180" y="115" width="320" height="50" rx="14" fill="rgba(255,255,255,0.08)"/>
+      <rect x="200" y="128" width="120" height="7" rx="3.5" fill="rgba(255,255,255,0.4)"/>
+      <rect x="200" y="141" width="200" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+      <defs><linearGradient id="mb1" x1="0" y1="0" x2="680" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#1e3a52"/><stop offset="1" stop-color="#2d6a9f"/></linearGradient></defs>
+    </svg>`,
+    music: `<svg viewBox="0 0 680 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="680" height="200" fill="url(#mb2)"/>
+      <circle cx="340" cy="100" r="80" fill="rgba(255,255,255,0.06)"/>
+      <circle cx="340" cy="100" r="50" fill="rgba(255,255,255,0.06)"/>
+      <path d="M315 70v60M330 60v80M345 65v70M360 70v60M375 75v50" stroke="rgba(255,255,255,0.55)" stroke-width="5" stroke-linecap="round"/>
+      <defs><linearGradient id="mb2" x1="0" y1="0" x2="680" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#4c1d95"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+    </svg>`,
+    workshop: `<svg viewBox="0 0 680 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="680" height="200" fill="url(#mb3)"/>
+      <rect x="160" y="50" width="360" height="100" rx="14" fill="rgba(255,255,255,0.1)"/>
+      <rect x="180" y="70" width="160" height="10" rx="5" fill="rgba(255,255,255,0.6)"/>
+      <rect x="180" y="86" width="260" height="6" rx="3" fill="rgba(255,255,255,0.3)"/>
+      <rect x="180" y="98" width="220" height="6" rx="3" fill="rgba(255,255,255,0.3)"/>
+      <rect x="180" y="118" width="100" height="20" rx="8" fill="rgba(255,255,255,0.2)"/>
+      <rect x="292" y="118" width="100" height="20" rx="8" fill="rgba(255,255,255,0.2)"/>
+      <defs><linearGradient id="mb3" x1="0" y1="0" x2="680" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#065f46"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+    </svg>`,
+    networking: `<svg viewBox="0 0 680 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="680" height="200" fill="url(#mb4)"/>
+      <circle cx="340" cy="80" r="35" fill="rgba(255,255,255,0.15)"/>
+      <circle cx="220" cy="140" r="26" fill="rgba(255,255,255,0.1)"/>
+      <circle cx="460" cy="135" r="28" fill="rgba(255,255,255,0.1)"/>
+      <line x1="340" y1="80" x2="220" y2="140" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="5 4"/>
+      <line x1="340" y1="80" x2="460" y2="135" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="5 4"/>
+      <line x1="220" y1="140" x2="460" y2="135" stroke="rgba(255,255,255,0.25)" stroke-width="2" stroke-dasharray="5 4"/>
+      <defs><linearGradient id="mb4" x1="0" y1="0" x2="680" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#7f1d1d"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+    </svg>`,
+  };
+
+  // Open modal
+  const openModal = (btn) => {
+    const d = btn.dataset;
+    const category = (d.category || 'conference').toLowerCase();
+
+    // Banner
+    const banner = document.getElementById('modalBanner');
+    banner.className = `modal-banner modal-banner-${category}`;
+    banner.innerHTML = bannerSVGs[category] || bannerSVGs.conference;
+
+    // Category tag color
+    const catColors = {
+      conference: '',
+      music:      'background:rgba(124,58,237,0.1);color:#7c3aed;border-color:#c4b5fd',
+      workshop:   'background:rgba(16,185,129,0.1);color:#065f46;border-color:#6ee7b7',
+      networking: 'background:rgba(249,115,22,0.1);color:#c2410c;border-color:#fdba74',
+    };
+    const catTag = document.getElementById('modalCategory');
+    catTag.textContent = d.category;
+    catTag.style.cssText = catColors[category] || '';
+
+    // Populate fields
+    document.getElementById('modalTitle').textContent       = d.title;
+    document.getElementById('modalShortDesc').textContent   = d.description;
+    document.getElementById('modalDate').textContent        = d.date;
+    document.getElementById('modalLocation').textContent    = d.location;
+    document.getElementById('modalAttendees').textContent   = d.attendees;
+    document.getElementById('modalPrice').textContent       = d.price;
+    document.getElementById('modalLongDesc').textContent    = d.long;
+    document.getElementById('modalOrganizer').textContent   = d.organizer;
+    document.getElementById('modalCapacity').textContent    = d.capacity;
+    document.getElementById('modalCategoryDetail').textContent = d.category;
+
+    // Tags
+    const tagsContainer = document.getElementById('modalTags');
+    tagsContainer.innerHTML = '';
+    try {
+      const tags = JSON.parse(d.tags.replace(/'/g, '"'));
+      tags.forEach(tag => {
+        const span = document.createElement('span');
+        span.className = 'modal-tag';
+        span.textContent = tag;
+        tagsContainer.appendChild(span);
+      });
+    } catch (_) {}
+
+    // Update register button to close modal and go to contact
+    registerBtn.onclick = () => {
+      closeModal();
+      setTimeout(() => {
+        const contact = document.getElementById('contact');
+        if (contact) {
+          const navH = document.getElementById('navbar').offsetHeight;
+          window.scrollTo({ top: contact.offsetTop - navH - 16, behavior: 'smooth' });
+        }
+      }, 260);
+    };
+
+    // Show modal
+    modal.removeAttribute('hidden');
+    document.body.style.overflow = 'hidden';
+
+    // Focus management
+    requestAnimationFrame(() => {
+      closeBtn.focus();
+    });
+  };
+
+  const closeModal = () => {
+    const container = modal.querySelector('.modal-container');
+    container.classList.add('closing');
+    container.addEventListener('animationend', () => {
+      modal.setAttribute('hidden', '');
+      document.body.style.overflow = '';
+      container.classList.remove('closing');
+    }, { once: true });
+  };
+
+  // Share button
+  shareBtn.addEventListener('click', () => {
+    const title = document.getElementById('modalTitle').textContent;
+    if (navigator.share) {
+      navigator.share({ title, url: window.location.href }).catch(() => {});
+    } else {
+      // Fallback: copy URL to clipboard
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        const orig = shareBtn.innerHTML;
+        shareBtn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Link Copied!`;
+        shareBtn.style.color = 'var(--green)';
+        shareBtn.style.borderColor = 'var(--green)';
+        setTimeout(() => {
+          shareBtn.innerHTML = orig;
+          shareBtn.style.color = '';
+          shareBtn.style.borderColor = '';
+        }, 2200);
+      }).catch(() => {});
+    }
+  });
+
+  // Delegate click on all "View Details" buttons
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.open-modal-btn');
+    if (btn) {
+      e.preventDefault();
+      openModal(btn);
+    }
+  });
+
+  // Close handlers
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.hasAttribute('hidden')) {
+      closeModal();
+    }
+  });
+
+  // Focus trap inside modal
+  modal.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab' || modal.hasAttribute('hidden')) return;
+    const focusable = modal.querySelectorAll(
+      'button, a[href], input, textarea, select, [tabindex]:not([tabindex="-1"])'
+    );
+    const first = focusable[0];
+    const last  = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault(); last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault(); first.focus();
+    }
+  });
+}
+
+// Wire up on DOMContentLoaded
+document.addEventListener('DOMContentLoaded', initEventModal);

@@ -394,7 +394,7 @@
                   </div>
                   <span>+2,840 going</span>
                 </div>
-                <a href="#contact" class="btn btn-sm">View Details</a>
+                <button class="btn btn-sm open-modal-btn" data-id="global-tech-summit" data-title="Global Tech Summit 2026" data-date="July 14, 2026" data-location="San Francisco, CA" data-category="Conference" data-attendees="+2,840 going" data-description="Join 3,000+ tech leaders exploring AI, Web3, and the future of distributed systems." data-long="The Global Tech Summit 2026 is the premier gathering for technology leaders, innovators, and entrepreneurs. Over three intensive days, attendees will explore cutting-edge topics including artificial intelligence, distributed systems, Web3 infrastructure, and the future of cloud computing. Featuring 80+ keynote speakers, hands-on workshops, and unparalleled networking opportunities with executives from the world's leading tech companies." data-price="$299" data-capacity="3,000 seats" data-organizer="TechVision Corp" data-tags='['AI', 'Web3', 'Cloud', 'Networking']'>View Details</button>
               </div>
             </div>
           </article>
@@ -432,7 +432,7 @@
                   </div>
                   <span>+8,120 going</span>
                 </div>
-                <a href="#contact" class="btn btn-sm">View Details</a>
+                <button class="btn btn-sm open-modal-btn" data-id="soundwave-festival" data-title="SoundWave Music Festival" data-date="August 2, 2026" data-location="Austin, TX" data-category="Music" data-attendees="+8,120 going" data-description="Three days of live performances across five stages featuring 60+ international artists." data-long="SoundWave Music Festival returns to Austin for its 10th anniversary edition. Spread across five unique stages in the heart of downtown Austin, this three-day celebration features over 60 international and local artists spanning indie rock, electronic, hip-hop, and world music. Beyond the music, enjoy curated food vendors, art installations, and late-night afterparties. This is the ultimate summer music experience." data-price="$149" data-capacity="10,000 seats" data-organizer="SoundWave Events" data-tags='['Music', 'Live', 'Festival', 'Arts']'>View Details</button>
               </div>
             </div>
           </article>
@@ -473,7 +473,7 @@
                   </div>
                   <span>+540 going</span>
                 </div>
-                <a href="#contact" class="btn btn-sm">View Details</a>
+                <button class="btn btn-sm open-modal-btn" data-id="uiux-masterclass" data-title="UI/UX Masterclass Workshop" data-date="August 19, 2026" data-location="Online / Remote" data-category="Workshop" data-attendees="+540 going" data-description="An intensive two-day deep dive into product design, Figma, and user research techniques." data-long="This intensive two-day online masterclass is designed for product designers, UX researchers, and developers who want to level up their design skills. Led by senior designers from top-tier product companies, you'll learn advanced Figma techniques, user research methodologies, usability testing frameworks, and how to build design systems that scale. All participants receive a certificate of completion and lifetime access to session recordings." data-price="$79" data-capacity="600 seats" data-organizer="DesignLab Academy" data-tags='['Design', 'Figma', 'UX', 'Remote']'>View Details</button>
               </div>
             </div>
           </article>
@@ -514,7 +514,7 @@
                   </div>
                   <span>+195 going</span>
                 </div>
-                <a href="#contact" class="btn btn-sm">View Details</a>
+                <button class="btn btn-sm open-modal-btn" data-id="founders-mixer" data-title="Founders & Investors Mixer" data-date="September 5, 2026" data-location="New York, NY" data-category="Networking" data-attendees="+195 going" data-description="An intimate evening connecting 200+ startup founders with leading venture capitalists and angel investors." data-long="The Founders & Investors Mixer is an exclusive, curated networking evening that brings together 200 carefully selected startup founders and 50+ venture capitalists and angel investors. Held at a premium venue in Manhattan, the evening features structured introduction rounds, a keynote from a top-tier VC, and open networking with cocktails. Each founder receives a pre-event profile reviewed by attending investors — maximizing the quality of every conversation." data-price="$49" data-capacity="250 seats" data-organizer="Elevate Ventures" data-tags='['Startup', 'VC', 'Networking', 'Investment']'>View Details</button>
               </div>
             </div>
           </article>
@@ -554,7 +554,7 @@
                   </div>
                   <span>+1,200 going</span>
                 </div>
-                <a href="#contact" class="btn btn-sm">View Details</a>
+                <button class="btn btn-sm open-modal-btn" data-id="climate-forum" data-title="Climate Innovation Forum" data-date="October 10, 2026" data-location="London, UK" data-category="Conference" data-attendees="+1,200 going" data-description="Bringing together scientists, entrepreneurs, and policymakers to tackle the climate crisis head-on." data-long="The Climate Innovation Forum is a landmark international conference uniting climate scientists, clean-tech entrepreneurs, policy makers, and impact investors under one roof. Sessions will cover breakthrough clean energy technologies, carbon markets, sustainable agriculture, climate finance, and policy frameworks. The forum concludes with a collaborative action plan published to global media. Attendees leave with actionable insights and a powerful network of climate champions." data-price="$199" data-capacity="1,500 seats" data-organizer="GreenSummit Foundation" data-tags='['Climate', 'Policy', 'Clean Tech', 'Impact']'>View Details</button>
               </div>
             </div>
           </article>
@@ -592,7 +592,7 @@
                   </div>
                   <span>+320 going</span>
                 </div>
-                <a href="#contact" class="btn btn-sm">View Details</a>
+                <button class="btn btn-sm open-modal-btn" data-id="brand-bootcamp" data-title="Brand Strategy Bootcamp" data-date="November 3, 2026" data-location="Chicago, IL" data-category="Workshop" data-attendees="+320 going" data-description="A full-day intensive for marketers and brand builders to craft compelling brand narratives and visual identities." data-long="The Brand Strategy Bootcamp is a full-day, hands-on intensive for marketers, founders, and creative directors who want to build brands that resonate. Through a series of guided exercises, case studies, and live critiques, you'll develop a complete brand strategy playbook — including positioning, tone of voice, visual identity principles, and a go-to-market messaging framework. Walk away with a tangible deliverable and expert feedback from seasoned brand strategists." data-price="$129" data-capacity="350 seats" data-organizer="BrandCraft Studio" data-tags='['Branding', 'Marketing', 'Strategy', 'Design']'>View Details</button>
               </div>
             </div>
           </article>
@@ -1070,6 +1070,116 @@
       </div>
     </div>
   </footer>
+
+  <!-- ═══════════════════════════════════════
+       EVENT DETAIL MODAL
+  ═══════════════════════════════════════ -->
+  <div class="modal-backdrop" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-container">
+      <!-- Close button -->
+      <button class="modal-close" id="modalClose" aria-label="Close event details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <!-- Modal hero banner -->
+      <div class="modal-banner" id="modalBanner" aria-hidden="true"></div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+
+        <!-- Header -->
+        <div class="modal-header">
+          <span class="modal-category-tag" id="modalCategory"></span>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-short-desc" id="modalShortDesc"></p>
+        </div>
+
+        <!-- Meta row -->
+        <div class="modal-meta-row">
+          <div class="modal-meta-item">
+            <div class="modal-meta-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <span class="modal-meta-label">Date</span>
+              <strong id="modalDate"></strong>
+            </div>
+          </div>
+          <div class="modal-meta-item">
+            <div class="modal-meta-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="modal-meta-label">Location</span>
+              <strong id="modalLocation"></strong>
+            </div>
+          </div>
+          <div class="modal-meta-item">
+            <div class="modal-meta-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <span class="modal-meta-label">Attendees</span>
+              <strong id="modalAttendees"></strong>
+            </div>
+          </div>
+          <div class="modal-meta-item">
+            <div class="modal-meta-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <span class="modal-meta-label">Ticket Price</span>
+              <strong id="modalPrice"></strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- About -->
+        <div class="modal-section">
+          <h3 class="modal-section-title">About This Event</h3>
+          <p id="modalLongDesc" class="modal-long-desc"></p>
+        </div>
+
+        <!-- Tags + Organizer -->
+        <div class="modal-two-col">
+          <div class="modal-section">
+            <h3 class="modal-section-title">Tags</h3>
+            <div class="modal-tags" id="modalTags"></div>
+          </div>
+          <div class="modal-section">
+            <h3 class="modal-section-title">Details</h3>
+            <div class="modal-details-list">
+              <div class="modal-detail-row">
+                <span>Organizer</span>
+                <strong id="modalOrganizer"></strong>
+              </div>
+              <div class="modal-detail-row">
+                <span>Capacity</span>
+                <strong id="modalCapacity"></strong>
+              </div>
+              <div class="modal-detail-row">
+                <span>Category</span>
+                <strong id="modalCategoryDetail"></strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="modal-cta">
+          <a href="#contact" class="btn btn-primary modal-register-btn" id="modalRegisterBtn">
+            Register Now
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <button class="btn btn-outline-modal" id="modalShareBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Share Event
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
 
   <!-- Back to top button -->
   <button class="back-to-top" id="backToTop" aria-label="Scroll back to top" hidden>
