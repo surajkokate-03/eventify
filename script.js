@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFooter();
   initSmoothScroll();
   initKeyboardNav();
+  initEventModal();
 });
 
 /* ─── NAVBAR ──────────────────────────────── */
@@ -588,18 +589,16 @@ function initEventModal() {
     document.getElementById('modalCapacity').textContent    = d.capacity;
     document.getElementById('modalCategoryDetail').textContent = d.category;
 
-    // Tags
+    // Tags — stored as "tag1|tag2|tag3"
     const tagsContainer = document.getElementById('modalTags');
     tagsContainer.innerHTML = '';
-    try {
-      const tags = JSON.parse(d.tags.replace(/'/g, '"'));
-      tags.forEach(tag => {
-        const span = document.createElement('span');
-        span.className = 'modal-tag';
-        span.textContent = tag;
-        tagsContainer.appendChild(span);
-      });
-    } catch (_) {}
+    const tags = (d.tags || '').split('|').filter(Boolean);
+    tags.forEach(tag => {
+      const span = document.createElement('span');
+      span.className = 'modal-tag';
+      span.textContent = tag.trim();
+      tagsContainer.appendChild(span);
+    });
 
     // Update register button to close modal and go to contact
     registerBtn.onclick = () => {
@@ -690,5 +689,3 @@ function initEventModal() {
   });
 }
 
-// Wire up on DOMContentLoaded
-document.addEventListener('DOMContentLoaded', initEventModal);
