@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>Eventify — Plan Extraordinary Events With Ease</title>
+  <meta name="description" content="Eventify is the modern event management platform for planning, promoting, and managing unforgettable events. Ticket management, guest registration, real-time analytics, and more." />
+  <meta name="keywords" content="event management, event planning, ticket management, event organizer, event platform" />
+  <meta name="author" content="Eventify" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Eventify — Plan Extraordinary Events With Ease" />
+  <meta property="og:description" content="Create, promote, and manage unforgettable events using our powerful event management platform." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourusername.github.io/eventify/" />
+  <meta property="og:image" content="assets/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Eventify — Plan Extraordinary Events With Ease" />
+  <meta name="twitter:description" content="Create, promote, and manage unforgettable events using our powerful event management platform." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" aria-label="Eventify home">
+        <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#5DAA5D"/>
+          <path d="M18 20h28v5H18zM18 29h18v5H18zM18 38h22v5H18z" fill="white"/>
+          <circle cx="47" cy="40" r="9" fill="#3d8c3d"/>
+          <path d="M44 40l2 2.5 4-4" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Eventify</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta-btn">Get Started</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════ -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-bg-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content fade-in">
+          <span class="hero-eyebrow">✦ The Modern Event Platform</span>
+          <h1 id="hero-heading">
+            Plan <span class="text-gradient">Extraordinary</span><br/>Events With Ease
+          </h1>
+          <p class="hero-sub">
+            Create, promote, and manage unforgettable events using our powerful event management platform. From intimate gatherings to massive conferences.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Get Started
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#events" class="btn btn-ghost">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5,3 19,12 5,21"/></svg>
+              </span>
+              Explore Events
+            </a>
+          </div>
+          <div class="hero-stats" aria-label="Platform statistics">
+            <div class="hero-stat">
+              <strong>500+</strong>
+              <span>Events</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong>50K+</strong>
+              <span>Attendees</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong>98%</strong>
+              <span>Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-illustration fade-in fade-delay" aria-hidden="true">
+          <!-- Custom SVG illustration -->
+          <svg class="hero-svg" viewBox="0 0 520 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Event management dashboard illustration">
+            <!-- Background card -->
+            <rect x="40" y="40" width="440" height="400" rx="28" fill="url(#cardGrad)" opacity="0.97"/>
+            <rect x="40" y="40" width="440" height="400" rx="28" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+
+            <!-- Sidebar -->
+            <rect x="40" y="40" width="100" height="400" rx="28" fill="url(#sideGrad)"/>
+            <rect x="140" y="40" width="1" height="400" fill="rgba(255,255,255,0.12)"/>
+
+            <!-- Sidebar icons -->
+            <rect x="62" y="82" width="20" height="20" rx="6" fill="white" opacity="0.9"/>
+            <rect x="62" y="116" width="20" height="20" rx="6" fill="white" opacity="0.35"/>
+            <rect x="62" y="150" width="20" height="20" rx="6" fill="white" opacity="0.35"/>
+            <rect x="62" y="184" width="20" height="20" rx="6" fill="white" opacity="0.35"/>
+            <rect x="62" y="218" width="20" height="20" rx="6" fill="white" opacity="0.35"/>
+            <circle cx="72" cy="390" r="14" fill="rgba(255,255,255,0.2)"/>
+
+            <!-- Top bar -->
+            <rect x="155" y="55" width="200" height="32" rx="10" fill="rgba(255,255,255,0.12)"/>
+            <circle cx="175" cy="71" r="6" fill="rgba(255,255,255,0.4)"/>
+            <rect x="186" y="66" width="80" height="5" rx="3" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="340" cy="71" r="10" fill="url(#avatarGrad)"/>
+
+            <!-- Main content area title -->
+            <rect x="155" y="102" width="130" height="10" rx="5" fill="rgba(255,255,255,0.7)"/>
+            <rect x="155" y="118" width="80" height="7" rx="3.5" fill="rgba(255,255,255,0.3)"/>
+
+            <!-- Stat cards row -->
+            <rect x="155" y="140" width="90" height="68" rx="14" fill="rgba(255,255,255,0.13)"/>
+            <rect x="155" y="140" width="90" height="68" rx="14" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <rect x="165" y="152" width="28" height="28" rx="8" fill="url(#greenGrad)"/>
+            <rect x="165" y="185" width="50" height="6" rx="3" fill="rgba(255,255,255,0.6)"/>
+            <rect x="165" y="196" width="35" height="5" rx="2.5" fill="rgba(255,255,255,0.3)"/>
+
+            <rect x="255" y="140" width="90" height="68" rx="14" fill="rgba(255,255,255,0.13)"/>
+            <rect x="255" y="140" width="90" height="68" rx="14" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <rect x="265" y="152" width="28" height="28" rx="8" fill="url(#purpleGrad)"/>
+            <rect x="265" y="185" width="50" height="6" rx="3" fill="rgba(255,255,255,0.6)"/>
+            <rect x="265" y="196" width="35" height="5" rx="2.5" fill="rgba(255,255,255,0.3)"/>
+
+            <rect x="355" y="140" width="90" height="68" rx="14" fill="rgba(255,255,255,0.13)"/>
+            <rect x="355" y="140" width="90" height="68" rx="14" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <rect x="365" y="152" width="28" height="28" rx="8" fill="url(#orangeGrad)"/>
+            <rect x="365" y="185" width="50" height="6" rx="3" fill="rgba(255,255,255,0.6)"/>
+            <rect x="365" y="196" width="35" height="5" rx="2.5" fill="rgba(255,255,255,0.3)"/>
+
+            <!-- Chart area -->
+            <rect x="155" y="222" width="180" height="140" rx="16" fill="rgba(255,255,255,0.1)"/>
+            <rect x="155" y="222" width="180" height="140" rx="16" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <rect x="168" y="234" width="80" height="8" rx="4" fill="rgba(255,255,255,0.55)"/>
+            <!-- Bar chart -->
+            <rect x="170" y="310" width="14" height="30" rx="4" fill="url(#greenGrad)" opacity="0.7"/>
+            <rect x="191" y="295" width="14" height="45" rx="4" fill="url(#greenGrad)"/>
+            <rect x="212" y="303" width="14" height="37" rx="4" fill="url(#greenGrad)" opacity="0.7"/>
+            <rect x="233" y="288" width="14" height="52" rx="4" fill="url(#greenGrad)"/>
+            <rect x="254" y="297" width="14" height="43" rx="4" fill="url(#greenGrad)" opacity="0.8"/>
+            <rect x="275" y="279" width="14" height="61" rx="4" fill="url(#greenGrad)"/>
+            <rect x="296" y="291" width="14" height="49" rx="4" fill="url(#greenGrad)" opacity="0.75"/>
+            <!-- Chart line -->
+            <polyline points="177,310 198,295 219,303 240,285 261,294 282,276 303,289" stroke="rgba(255,255,255,0.7)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Event list panel -->
+            <rect x="345" y="222" width="135" height="140" rx="16" fill="rgba(255,255,255,0.1)"/>
+            <rect x="345" y="222" width="135" height="140" rx="16" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <rect x="357" y="234" width="70" height="8" rx="4" fill="rgba(255,255,255,0.55)"/>
+            <!-- Event items -->
+            <circle cx="367" cy="263" r="8" fill="url(#greenGrad)"/>
+            <rect x="382" y="258" width="60" height="6" rx="3" fill="rgba(255,255,255,0.6)"/>
+            <rect x="382" y="268" width="40" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="367" cy="292" r="8" fill="url(#purpleGrad)"/>
+            <rect x="382" y="287" width="60" height="6" rx="3" fill="rgba(255,255,255,0.6)"/>
+            <rect x="382" y="297" width="40" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="367" cy="321" r="8" fill="url(#orangeGrad)"/>
+            <rect x="382" y="316" width="60" height="6" rx="3" fill="rgba(255,255,255,0.6)"/>
+            <rect x="382" y="326" width="40" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+
+            <!-- Bottom row -->
+            <rect x="155" y="375" width="280" height="46" rx="14" fill="rgba(255,255,255,0.1)"/>
+            <rect x="155" y="375" width="280" height="46" rx="14" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <rect x="168" y="386" width="60" height="6" rx="3" fill="rgba(255,255,255,0.5)"/>
+            <rect x="168" y="397" width="40" height="4" rx="2" fill="rgba(255,255,255,0.25)"/>
+            <!-- Progress bar -->
+            <rect x="252" y="393" width="120" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+            <rect x="252" y="393" width="84" height="6" rx="3" fill="url(#greenGrad)"/>
+            <rect x="382" y="386" width="40" height="18" rx="6" fill="url(#greenGrad)"/>
+
+            <!-- Floating notification -->
+            <rect x="340" y="56" width="140" height="56" rx="14" fill="white" filter="url(#notifShadow)"/>
+            <circle cx="362" cy="84" r="12" fill="url(#greenGrad)"/>
+            <rect x="381" y="72" width="80" height="7" rx="3.5" fill="#1a2332"/>
+            <rect x="381" y="83" width="56" height="5" rx="2.5" fill="#8892a4"/>
+            <rect x="381" y="94" width="40" height="5" rx="2.5" fill="#5DAA5D"/>
+
+            <!-- Defs -->
+            <defs>
+              <linearGradient id="cardGrad" x1="40" y1="40" x2="480" y2="440" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1e3a52"/>
+                <stop offset="100%" stop-color="#0f2235"/>
+              </linearGradient>
+              <linearGradient id="sideGrad" x1="40" y1="40" x2="140" y2="440" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#5DAA5D"/>
+                <stop offset="100%" stop-color="#3d8c3d"/>
+              </linearGradient>
+              <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                <stop offset="0%" stop-color="#7ecf7e"/>
+                <stop offset="100%" stop-color="#5DAA5D"/>
+              </linearGradient>
+              <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                <stop offset="0%" stop-color="#a78bfa"/>
+                <stop offset="100%" stop-color="#7c3aed"/>
+              </linearGradient>
+              <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                <stop offset="0%" stop-color="#fbbf24"/>
+                <stop offset="100%" stop-color="#f59e0b"/>
+              </linearGradient>
+              <radialGradient id="avatarGrad">
+                <stop offset="0%" stop-color="#f472b6"/>
+                <stop offset="100%" stop-color="#ec4899"/>
+              </radialGradient>
+              <filter id="notifShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="rgba(0,0,0,0.2)"/>
+              </filter>
+            </defs>
+          </svg>
+
+          <!-- Floating badges -->
+          <div class="float-badge float-badge-1">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5DAA5D" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Event Live!</span>
+          </div>
+          <div class="float-badge float-badge-2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>+120 Registrations</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#services" class="scroll-indicator" aria-label="Scroll to services section">
+        <div class="scroll-dot"></div>
+      </a>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SERVICES / FEATURES
+    ═══════════════════════════════════════ -->
+    <section class="section services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">What We Offer</span>
+          <h2 id="services-heading">Everything You Need to<br/><span class="text-gradient">Run Great Events</span></h2>
+          <p class="section-sub">A complete toolkit for modern event organizers. Plan, promote, and execute with confidence.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card fade-in" tabindex="0">
+            <div class="service-icon" style="--icon-color: #5DAA5D; --icon-bg: #edf7ed;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+            </div>
+            <h3>Event Planning</h3>
+            <p>Intuitive drag-and-drop tools to schedule, assign tasks, and keep your entire team aligned from day one to showtime.</p>
+            <a href="#contact" class="card-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="service-card fade-in" tabindex="0">
+            <div class="service-icon" style="--icon-color: #7c3aed; --icon-bg: #f3f0ff;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <h3>Event Promotion</h3>
+            <p>Reach your audience with built-in email campaigns, social sharing, and embeddable event widgets that convert visitors.</p>
+            <a href="#contact" class="card-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="service-card fade-in" tabindex="0">
+            <div class="service-icon" style="--icon-color: #f59e0b; --icon-bg: #fffbeb;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5v2M15 11v2M15 17v2M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4V7a2 2 0 0 1 2-2z"/></svg>
+            </div>
+            <h3>Ticket Management</h3>
+            <p>Flexible ticketing with tiers, promo codes, waitlists, and one-click QR scanning at the door. Sell more, stress less.</p>
+            <a href="#contact" class="card-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="service-card fade-in" tabindex="0">
+            <div class="service-icon" style="--icon-color: #ec4899; --icon-bg: #fdf2f8;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Guest Registration</h3>
+            <p>Custom registration forms, automated confirmations, and a real-time attendee dashboard to manage check-ins effortlessly.</p>
+            <a href="#contact" class="card-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="service-card fade-in" tabindex="0">
+            <div class="service-icon" style="--icon-color: #06b6d4; --icon-bg: #ecfeff;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><polyline points="2 20 22 20"/></svg>
+            </div>
+            <h3>Real-Time Analytics</h3>
+            <p>Live dashboards tracking ticket sales, revenue, attendance rates, and engagement metrics — all in one clean view.</p>
+            <a href="#contact" class="card-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="service-card fade-in" tabindex="0">
+            <div class="service-icon" style="--icon-color: #f97316; --icon-bg: #fff7ed;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+            </div>
+            <h3>Vendor Coordination</h3>
+            <p>Centralized vendor portal to onboard caterers, AV teams, and suppliers. Contracts, payments, and comms — all in one place.</p>
+            <a href="#contact" class="card-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         EVENTS
+    ═══════════════════════════════════════ -->
+    <section class="section events-section" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Upcoming Events</span>
+          <h2 id="events-heading">Don't Miss These<br/><span class="text-gradient">Incredible Experiences</span></h2>
+          <p class="section-sub">Discover hand-curated events happening near you and around the world.</p>
+        </div>
+
+        <div class="events-filter fade-in" role="group" aria-label="Event category filter">
+          <button class="filter-btn active" data-filter="all">All Events</button>
+          <button class="filter-btn" data-filter="conference">Conference</button>
+          <button class="filter-btn" data-filter="music">Music</button>
+          <button class="filter-btn" data-filter="workshop">Workshop</button>
+          <button class="filter-btn" data-filter="networking">Networking</button>
+        </div>
+
+        <div class="events-grid" id="eventsGrid">
+
+          <article class="event-card fade-in" data-category="conference" tabindex="0">
+            <div class="event-image" style="background: linear-gradient(135deg, #1e3a52 0%, #2d6a9f 100%);">
+              <svg class="event-placeholder-svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+                <rect width="400" height="220" fill="url(#ep1)"/>
+                <circle cx="200" cy="90" r="50" fill="rgba(255,255,255,0.08)"/>
+                <rect x="130" y="70" width="140" height="8" rx="4" fill="rgba(255,255,255,0.35)"/>
+                <rect x="155" y="86" width="90" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+                <rect x="100" y="115" width="200" height="60" rx="12" fill="rgba(255,255,255,0.1)"/>
+                <rect x="115" y="127" width="80" height="6" rx="3" fill="rgba(255,255,255,0.5)"/>
+                <rect x="115" y="138" width="120" height="5" rx="2.5" fill="rgba(255,255,255,0.25)"/>
+                <rect x="115" y="149" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.25)"/>
+                <defs><linearGradient id="ep1" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#1e3a52"/><stop offset="1" stop-color="#2d6a9f"/></linearGradient></defs>
+              </svg>
+              <span class="event-category-tag">Conference</span>
+            </div>
+            <div class="event-body">
+              <div class="event-meta">
+                <span class="event-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  July 14, 2026
+                </span>
+                <span class="event-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  San Francisco, CA
+                </span>
+              </div>
+              <h3>Global Tech Summit 2026</h3>
+              <p>Join 3,000+ tech leaders exploring AI, Web3, and the future of distributed systems.</p>
+              <div class="event-footer">
+                <div class="event-attendees">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#f472b6,#ec4899)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#60a5fa,#3b82f6)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#34d399,#10b981)"></div>
+                  </div>
+                  <span>+2,840 going</span>
+                </div>
+                <a href="#contact" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card fade-in" data-category="music" tabindex="0">
+            <div class="event-image" style="background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);">
+              <svg class="event-placeholder-svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+                <rect width="400" height="220" fill="url(#ep2)"/>
+                <circle cx="200" cy="110" r="70" fill="rgba(255,255,255,0.06)"/>
+                <circle cx="200" cy="110" r="40" fill="rgba(255,255,255,0.08)"/>
+                <path d="M190 95v30M200 90v40M210 95v30M180 100v20M220 100v20" stroke="rgba(255,255,255,0.6)" stroke-width="4" stroke-linecap="round"/>
+                <defs><linearGradient id="ep2" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#4c1d95"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+              </svg>
+              <span class="event-category-tag" style="--tag-color: #7c3aed;">Music</span>
+            </div>
+            <div class="event-body">
+              <div class="event-meta">
+                <span class="event-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  August 2, 2026
+                </span>
+                <span class="event-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Austin, TX
+                </span>
+              </div>
+              <h3>SoundWave Music Festival</h3>
+              <p>Three days of live performances across five stages featuring 60+ international artists.</p>
+              <div class="event-footer">
+                <div class="event-attendees">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#a78bfa,#7c3aed)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#fbbf24,#f59e0b)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#f87171,#ef4444)"></div>
+                  </div>
+                  <span>+8,120 going</span>
+                </div>
+                <a href="#contact" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card fade-in" data-category="workshop" tabindex="0">
+            <div class="event-image" style="background: linear-gradient(135deg, #065f46 0%, #10b981 100%);">
+              <svg class="event-placeholder-svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+                <rect width="400" height="220" fill="url(#ep3)"/>
+                <rect x="80" y="60" width="240" height="100" rx="14" fill="rgba(255,255,255,0.1)"/>
+                <rect x="100" y="80" width="100" height="8" rx="4" fill="rgba(255,255,255,0.6)"/>
+                <rect x="100" y="94" width="160" height="5" rx="2.5" fill="rgba(255,255,255,0.3)"/>
+                <rect x="100" y="104" width="140" height="5" rx="2.5" fill="rgba(255,255,255,0.3)"/>
+                <rect x="100" y="120" width="70" height="24" rx="8" fill="rgba(255,255,255,0.2)"/>
+                <rect x="180" y="120" width="70" height="24" rx="8" fill="rgba(255,255,255,0.2)"/>
+                <defs><linearGradient id="ep3" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#065f46"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+              </svg>
+              <span class="event-category-tag" style="--tag-color: #10b981;">Workshop</span>
+            </div>
+            <div class="event-body">
+              <div class="event-meta">
+                <span class="event-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  August 19, 2026
+                </span>
+                <span class="event-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Online / Remote
+                </span>
+              </div>
+              <h3>UI/UX Masterclass Workshop</h3>
+              <p>An intensive two-day deep dive into product design, Figma, and user research techniques.</p>
+              <div class="event-footer">
+                <div class="event-attendees">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#6ee7b7,#34d399)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#93c5fd,#60a5fa)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#fde68a,#fbbf24)"></div>
+                  </div>
+                  <span>+540 going</span>
+                </div>
+                <a href="#contact" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card fade-in" data-category="networking" tabindex="0">
+            <div class="event-image" style="background: linear-gradient(135deg, #7f1d1d 0%, #f97316 100%);">
+              <svg class="event-placeholder-svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+                <rect width="400" height="220" fill="url(#ep4)"/>
+                <circle cx="200" cy="90" r="28" fill="rgba(255,255,255,0.15)"/>
+                <circle cx="130" cy="140" r="20" fill="rgba(255,255,255,0.1)"/>
+                <circle cx="270" cy="130" r="22" fill="rgba(255,255,255,0.1)"/>
+                <line x1="200" y1="90" x2="130" y2="140" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="4 3"/>
+                <line x1="200" y1="90" x2="270" y2="130" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="4 3"/>
+                <line x1="130" y1="140" x2="270" y2="130" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="4 3"/>
+                <defs><linearGradient id="ep4" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#7f1d1d"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+              </svg>
+              <span class="event-category-tag" style="--tag-color: #f97316;">Networking</span>
+            </div>
+            <div class="event-body">
+              <div class="event-meta">
+                <span class="event-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  September 5, 2026
+                </span>
+                <span class="event-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  New York, NY
+                </span>
+              </div>
+              <h3>Founders & Investors Mixer</h3>
+              <p>An intimate evening connecting 200+ startup founders with leading venture capitalists and angel investors.</p>
+              <div class="event-footer">
+                <div class="event-attendees">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#fb923c,#f97316)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#e879f9,#d946ef)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#38bdf8,#0ea5e9)"></div>
+                  </div>
+                  <span>+195 going</span>
+                </div>
+                <a href="#contact" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card fade-in" data-category="conference" tabindex="0">
+            <div class="event-image" style="background: linear-gradient(135deg, #0c4a6e 0%, #0ea5e9 100%);">
+              <svg class="event-placeholder-svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+                <rect width="400" height="220" fill="url(#ep5)"/>
+                <rect x="60" y="70" width="280" height="80" rx="12" fill="rgba(255,255,255,0.08)"/>
+                <rect x="80" y="88" width="40" height="40" rx="8" fill="rgba(255,255,255,0.15)"/>
+                <rect x="132" y="90" width="140" height="8" rx="4" fill="rgba(255,255,255,0.5)"/>
+                <rect x="132" y="104" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.25)"/>
+                <rect x="132" y="115" width="80" height="5" rx="2.5" fill="rgba(255,255,255,0.25)"/>
+                <defs><linearGradient id="ep5" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#0c4a6e"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+              </svg>
+              <span class="event-category-tag">Conference</span>
+            </div>
+            <div class="event-body">
+              <div class="event-meta">
+                <span class="event-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  October 10, 2026
+                </span>
+                <span class="event-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  London, UK
+                </span>
+              </div>
+              <h3>Climate Innovation Forum</h3>
+              <p>Bringing together scientists, entrepreneurs, and policymakers to tackle the climate crisis head-on.</p>
+              <div class="event-footer">
+                <div class="event-attendees">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#7dd3fc,#38bdf8)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#6ee7b7,#34d399)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#c084fc,#a855f7)"></div>
+                  </div>
+                  <span>+1,200 going</span>
+                </div>
+                <a href="#contact" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card fade-in" data-category="workshop" tabindex="0">
+            <div class="event-image" style="background: linear-gradient(135deg, #831843 0%, #ec4899 100%);">
+              <svg class="event-placeholder-svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+                <rect width="400" height="220" fill="url(#ep6)"/>
+                <polygon points="200,50 260,140 140,140" fill="rgba(255,255,255,0.1)"/>
+                <polygon points="200,70 248,140 152,140" fill="rgba(255,255,255,0.08)"/>
+                <circle cx="200" cy="100" r="15" fill="rgba(255,255,255,0.3)"/>
+                <defs><linearGradient id="ep6" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#831843"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+              </svg>
+              <span class="event-category-tag" style="--tag-color: #ec4899;">Workshop</span>
+            </div>
+            <div class="event-body">
+              <div class="event-meta">
+                <span class="event-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  November 3, 2026
+                </span>
+                <span class="event-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Chicago, IL
+                </span>
+              </div>
+              <h3>Brand Strategy Bootcamp</h3>
+              <p>A full-day intensive for marketers and brand builders to craft compelling brand narratives and visual identities.</p>
+              <div class="event-footer">
+                <div class="event-attendees">
+                  <div class="avatar-stack" aria-hidden="true">
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#f9a8d4,#f472b6)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#a5b4fc,#818cf8)"></div>
+                    <div class="avatar-mini" style="background: linear-gradient(135deg,#6ee7b7,#34d399)"></div>
+                  </div>
+                  <span>+320 going</span>
+                </div>
+                <a href="#contact" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         STATISTICS / COUNTERS
+    ═══════════════════════════════════════ -->
+    <section class="section stats-section" aria-labelledby="stats-heading">
+      <div class="stats-bg" aria-hidden="true"></div>
+      <div class="container">
+        <h2 id="stats-heading" class="sr-only">Platform Statistics</h2>
+        <div class="stats-grid">
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="500" data-suffix="+">0</div>
+            <div class="stat-label">Events Managed</div>
+          </div>
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="50000" data-suffix="+">0</div>
+            <div class="stat-label">Attendees Served</div>
+          </div>
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="300" data-suffix="+">0</div>
+            <div class="stat-label">Global Partners</div>
+          </div>
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="98" data-suffix="%">0</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         GALLERY
+    ═══════════════════════════════════════ -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Photo Gallery</span>
+          <h2 id="gallery-heading">Moments That<br/><span class="text-gradient">Last Forever</span></h2>
+          <p class="section-sub">A glimpse into the extraordinary events we've helped bring to life.</p>
+        </div>
+
+        <div class="gallery-masonry" role="list" aria-label="Event photo gallery">
+
+          <div class="gallery-item gallery-tall fade-in" role="listitem">
+            <img
+              data-src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800'%3E%3Crect fill='%23e5e7eb' width='600' height='800'/%3E%3C/svg%3E"
+              alt="Large conference hall with hundreds of attendees"
+              class="gallery-img lazy"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <span>Global Tech Summit</span>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in" role="listitem">
+            <img
+              data-src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600&q=80"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%23e5e7eb' width='600' height='400'/%3E%3C/svg%3E"
+              alt="Concert festival with colorful stage lights"
+              class="gallery-img lazy"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <span>SoundWave Festival</span>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in" role="listitem">
+            <img
+              data-src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&q=80"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%23e5e7eb' width='600' height='400'/%3E%3C/svg%3E"
+              alt="Workshop participants collaborating around a table"
+              class="gallery-img lazy"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <span>Design Workshop</span>
+            </div>
+          </div>
+
+          <div class="gallery-item gallery-wide fade-in" role="listitem">
+            <img
+              data-src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect fill='%23e5e7eb' width='800' height='400'/%3E%3C/svg%3E"
+              alt="Corporate networking event with professionals mingling"
+              class="gallery-img lazy"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <span>Founders Mixer</span>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in" role="listitem">
+            <img
+              data-src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=600&q=80"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%23e5e7eb' width='600' height='400'/%3E%3C/svg%3E"
+              alt="Speaker presenting on stage to a large audience"
+              class="gallery-img lazy"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <span>Climate Forum</span>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in" role="listitem">
+            <img
+              data-src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%23e5e7eb' width='600' height='400'/%3E%3C/svg%3E"
+              alt="Outdoor music festival crowd at sunset"
+              class="gallery-img lazy"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <span>Summer Fest</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         TESTIMONIALS
+    ═══════════════════════════════════════ -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">What Clients Say</span>
+          <h2 id="testimonials-heading">Trusted by <span class="text-gradient">Event Professionals</span><br/>Worldwide</h2>
+          <p class="section-sub">Don't take our word for it — hear from the organizers who've transformed their events with Eventify.</p>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card fade-in" tabindex="0">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              <p>"Eventify completely transformed how we run our annual conference. The real-time analytics alone saved us from three potential disasters. I can't imagine going back to spreadsheets."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #f472b6, #ec4899);" aria-hidden="true">
+                <span>SM</span>
+              </div>
+              <div class="author-info">
+                <strong>Sarah Mitchell</strong>
+                <span>Head of Events, TechVision Corp</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-featured fade-in" tabindex="0">
+            <div class="testimonial-quote-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M8 20c0-4.4 3.6-8 8-8V8c-6.6 0-12 5.4-12 12v8h8v-8zm16 0c0-4.4-3.6-8-8-8V8c6.6 0 12 5.4 12 12v8h-8v-8z" fill="currentColor" opacity="0.3"/></svg>
+            </div>
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              <p>"We sold out a 5,000-seat music festival in under 48 hours using Eventify's promotion tools. The tiered ticketing system and promo codes are a game-changer. Our revenue jumped 40% this year."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #60a5fa, #3b82f6);" aria-hidden="true">
+                <span>JR</span>
+              </div>
+              <div class="author-info">
+                <strong>James Rodriguez</strong>
+                <span>Festival Director, SoundWave Events</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card fade-in" tabindex="0">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              <p>"The vendor coordination module cut our pre-event admin time in half. Everything from contracts to catering orders in one dashboard. Our team finally has time to focus on what matters — the experience."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #34d399, #10b981);" aria-hidden="true">
+                <span>AK</span>
+              </div>
+              <div class="author-info">
+                <strong>Aisha Khan</strong>
+                <span>Lead Organizer, GreenSummit Foundation</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PRICING
+    ═══════════════════════════════════════ -->
+    <section class="section pricing-section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Pricing Plans</span>
+          <h2 id="pricing-heading">Simple, Transparent<br/><span class="text-gradient">Pricing</span></h2>
+          <p class="section-sub">No hidden fees. No surprises. Scale up or down anytime.</p>
+        </div>
+
+        <div class="pricing-toggle fade-in" role="group" aria-label="Billing period toggle">
+          <button class="toggle-btn active" id="monthlyBtn" aria-pressed="true">Monthly</button>
+          <button class="toggle-btn" id="annualBtn" aria-pressed="false">Annual <span class="save-badge">Save 20%</span></button>
+        </div>
+
+        <div class="pricing-grid">
+
+          <article class="pricing-card fade-in" tabindex="0">
+            <div class="pricing-header">
+              <div class="pricing-icon" style="background: linear-gradient(135deg,#e0f7e0,#c8e6c9);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5DAA5D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <h3>Starter</h3>
+              <p>Perfect for individuals and small teams hosting occasional events.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="29" data-annual="23">$29</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="pricing-features" aria-label="Starter plan features">
+              <li class="feature-yes">Up to 5 events/month</li>
+              <li class="feature-yes">500 attendees per event</li>
+              <li class="feature-yes">Basic ticketing</li>
+              <li class="feature-yes">Email support</li>
+              <li class="feature-yes">Basic analytics</li>
+              <li class="feature-no">Custom branding</li>
+              <li class="feature-no">Vendor portal</li>
+              <li class="feature-no">Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card pricing-featured fade-in" tabindex="0" aria-label="Most popular plan">
+            <div class="popular-badge">Most Popular</div>
+            <div class="pricing-header">
+              <div class="pricing-icon" style="background: rgba(255,255,255,0.2);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <h3>Professional</h3>
+              <p>For growing organizations running regular, high-impact events.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="79" data-annual="63">$79</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="pricing-features" aria-label="Professional plan features">
+              <li class="feature-yes">Unlimited events</li>
+              <li class="feature-yes">5,000 attendees per event</li>
+              <li class="feature-yes">Advanced ticketing + promo codes</li>
+              <li class="feature-yes">Priority email & chat support</li>
+              <li class="feature-yes">Full analytics dashboard</li>
+              <li class="feature-yes">Custom branding</li>
+              <li class="feature-yes">Vendor portal</li>
+              <li class="feature-no">Dedicated account manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-white-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card fade-in" tabindex="0">
+            <div class="pricing-header">
+              <div class="pricing-icon" style="background: linear-gradient(135deg,#fef3c7,#fde68a);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <h3>Enterprise</h3>
+              <p>For large organisations that need full control, security, and scale.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="199" data-annual="159">$199</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="pricing-features" aria-label="Enterprise plan features">
+              <li class="feature-yes">Unlimited everything</li>
+              <li class="feature-yes">Unlimited attendees</li>
+              <li class="feature-yes">White-label solution</li>
+              <li class="feature-yes">24/7 dedicated support</li>
+              <li class="feature-yes">Advanced analytics + exports</li>
+              <li class="feature-yes">Custom branding</li>
+              <li class="feature-yes">Full vendor portal</li>
+              <li class="feature-yes">Dedicated account manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-full">Contact Sales</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════ -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-info fade-in">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 id="contact-heading">Ready to Plan Your<br/><span class="text-gradient">Next Big Event?</span></h2>
+            <p>Tell us about your vision and we'll show you exactly how Eventify can make it extraordinary.</p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.4 6.4l1.02-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+1 (888) 123-4567</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <span>hello@eventify.com</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <strong>Office</strong>
+                  <span>123 Market Street, SF, CA 94105</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap fade-in">
+            <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="contactName" name="name" placeholder="Jane Smith" required autocomplete="name" aria-required="true" />
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="contactEmail" name="email" placeholder="jane@company.com" required autocomplete="email" aria-required="true" />
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contactSubject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Tell us about your event" required aria-required="true" />
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Describe your event goals, expected attendance, and timeline..." required aria-required="true"></textarea>
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                Send Message
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Message sent! We'll be in touch within 24 hours.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo" aria-label="Eventify home">
+            <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#5DAA5D"/>
+              <path d="M18 20h28v5H18zM18 29h18v5H18zM18 38h22v5H18z" fill="white"/>
+              <circle cx="47" cy="40" r="9" fill="#3d8c3d"/>
+              <path d="M44 40l2 2.5 4-4" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Eventify</span>
+          </a>
+          <p>The modern platform for creating, promoting, and managing unforgettable events.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Follow us on Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.43 1a9 9 0 0 1-2.88 1.1A4.52 4.52 0 0 0 11.1 6.6 12.82 12.82 0 0 1 1.64 2s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Quick links">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Company links">
+          <h4>Company</h4>
+          <ul role="list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Get the latest event industry news, platform updates, and exclusive tips delivered to your inbox.</p>
+          <form class="newsletter-form" aria-label="Newsletter subscription" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address for newsletter</label>
+            <input
+              type="email"
+              id="newsletterEmail"
+              name="newsletter-email"
+              placeholder="your@email.com"
+              required
+              autocomplete="email"
+              aria-required="true"
+            />
+            <button type="submit" class="btn btn-primary" aria-label="Subscribe to newsletter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> Eventify. All rights reserved. Made with ♥ for event creators everywhere.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
